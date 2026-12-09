@@ -53,8 +53,8 @@ int binary_tree_is_perfect(const binary_tree_t *tree)
 	/**
 	 * same as:
 	 * if (left == 1 && right == 1)
-	 * 	return (1)
+	 * return (1)
 	 * else
-	 * 	return (0);
+	 * return (0);
 	 */
 }
